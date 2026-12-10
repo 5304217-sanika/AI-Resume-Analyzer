@@ -7,13 +7,13 @@ The AI Resume Analyzer is a web-based application that analyzes resumes uploaded
 The goal of this project is to simplify resume evaluation and help candidates understand how well their skills align with different career opportunities.
 
 ## Features:
-- 📄 Upload and analyze resumes in PDF format
-- 🧠 Automated skill extraction from resumes
-- 🎯 Identify missing or relevant skills
-- 💼 Match resumes with suitable job roles
-- 📊 Calculate job matching scores
-- 🔍 Analyze skill compatibility with different career profiles
-- 🌐 Interactive web interface using Streamlit
+-  Upload and analyze resumes in PDF format
+-  Automated skill extraction from resumes
+-  Identify missing or relevant skills
+-  Match resumes with suitable job roles
+-  Calculate job matching scores
+-  Analyze skill compatibility with different career profiles
+-  Interactive web interface using Streamlit
 
 ## Technologies Used:
 - **Python** – Core programming language
